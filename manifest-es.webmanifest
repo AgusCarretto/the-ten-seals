@@ -1,0 +1,29 @@
+{
+    "name":  "Los Diez Sellos",
+    "short_name":  "Diez Sellos",
+    "lang":  "es",
+    "start_url":  "./",
+    "scope":  "./",
+    "display":  "fullscreen",
+    "orientation":  "landscape",
+    "background_color":  "#16121b",
+    "theme_color":  "#16121b",
+    "icons":  [
+                  {
+                      "type":  "image/png",
+                      "sizes":  "192x192",
+                      "src":  "icono-192.png"
+                  },
+                  {
+                      "type":  "image/png",
+                      "sizes":  "512x512",
+                      "src":  "icono-512.png"
+                  },
+                  {
+                      "purpose":  "maskable",
+                      "type":  "image/png",
+                      "sizes":  "512x512",
+                      "src":  "icono-512.png"
+                  }
+              ]
+}
